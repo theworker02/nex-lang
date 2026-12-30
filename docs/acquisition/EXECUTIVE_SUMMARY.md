@@ -6,7 +6,7 @@
 
 ## Strategic read
 
-Run programs is proprietary Product IP associated with `theworker02/nex-lang`. Acquisition value is the working materials, documentation, and a clear path to either a commercial license or an asset purchase â€” not an open-source community project.
+The software is available under the [MIT License](../../LICENSE). The acquisition materials describe the assets available for a separate transaction.
 
 ## Maturity (honest)
 
@@ -15,7 +15,7 @@ Run programs is proprietary Product IP associated with `theworker02/nex-lang`. A
 | Production customers / ARR | Not claimed here â€” verify separately |
 | Filed patents | Not claimed â€” confirm in diligence |
 | Completeness vs README | README + tests are authoritative |
-| License | Proprietary; sale/license required |
+| License | MIT |
 
 ## Buyer next step
 
